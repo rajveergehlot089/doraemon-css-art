@@ -1,0 +1,342 @@
+*{
+	padding: 0px;
+	margin: 0px;
+	box-sizing: border-box;
+
+}
+.mainbox{
+	width:100%;
+	/*background: black;*/
+
+}
+.mainboxinner{
+	width: 800px;
+	height: 800Px;
+	border: 0px solid black;
+	margin: auto;
+	background-color: lightgray;
+}
+.dorhead{
+	width: 400px;
+	height: 370px;
+	border-radius: 50%;
+	background: #018DFF;
+	margin: auto;
+	margin-top: 50px;
+	margin-bottom:-35px;
+	border: 2px solid black;
+}
+.doreyes{
+	display: flex;
+	width: 200px;
+	height: 100px;
+	margin: auto;
+	margin-bottom: -40px;
+	justify-content: center;   
+    align-items: center;     
+}
+.eyeleft{
+	width: 45%;
+	height: 98%;
+	margin-top: 20px;
+	background-color: white;
+	border-radius: 50%;
+	border: 3px solid black;
+	display: flex;
+	align-items:center ;
+	justify-content: flex-end;
+	padding-right:10px ;
+}
+.eyeright{
+	width: 45%;
+	height: 98%;
+	margin-top: 20px;
+	background-color: white;
+	border-radius: 50%;
+	border: 3px solid black;
+	display: flex;
+	justify-content: flex-start;
+	align-items: center;
+	padding-left:10px ;
+}
+.pupil{
+	height: 40px;
+	width: 30px;
+	border-radius: 50%;
+	background-color: black;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.pupilwhite{
+	height: 15px;
+	width: 10px;
+	border-radius: 50%;
+	background-color: white;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.dorheadmid{
+	height: 300px;
+	margin: auto;
+	margin-top:0px ;
+	width: 350px;
+	background: white;
+	border-radius: 50%;
+	border: 3px solid black;
+	display: flex;
+	flex-direction: column;
+	/*justify-content: center;*/
+	align-items: center;
+}
+.nose{
+	height: 55px;
+	width: 55px;
+	background-color: red;
+	margin-top: 30px;
+	border-radius:50%;
+	border:3px solid black ;
+	display: flex;
+	align-items: center;
+}
+.nosewhite{
+	height: 25px;
+	width: 25px;
+	background-color: white;
+	margin-left: 5px;
+	margin-bottom: 10px;
+	border-radius:50%;
+}
+.noseline{
+	height: 50px;
+	width: 1px;
+	border: 2px solid black;
+}
+.mouth{
+	width: 250px;
+	height: 120px;
+	background: red;
+	border: 3px solid black;
+	border-radius: 5px 5px 120px 120px;
+	display: flex;
+	align-items: end;
+	justify-content: center;
+	overflow: hidden;
+}
+.toungue{
+	height: 50px;
+	width: 150px;
+	background-color:darkorange;
+	border: 2px solid black;
+	border-radius: 60px 60px 0px 0px;
+	border-bottom: none;
+}
+.belt{
+	height: 30px;
+	width: 250px;
+	background-color: red;
+	border-radius: 15px;
+	border: 2px solid black;
+	margin: auto;
+	display: flex;
+	align-items: start;
+	justify-content: center;
+}
+.bell{
+	height: 60px;
+	width: 60px;
+	background-color: yellow;
+	border: 2px solid black;
+	border-radius: 50%;
+	z-index: 999;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+}
+.bellring{
+	height: 5px;
+	width: 60px;
+	border: 2px solid black;
+	background-color: yellow;
+	border-radius: 5px;
+	margin:8px 0px 5px 0px;
+}
+.bellcircle{
+	height: 20px;
+	width: 20px;
+	border: 2px solid black;
+	background-color: #806D4A;
+	border-radius: 50%;
+}
+.bellline{
+	height: 15px;
+	width: 2px;
+	border: 2px solid black;
+}
+.dorbody{
+	width:800px;
+	height: 250px;
+	margin: auto;
+	display: flex;
+	justify-content: center;
+	align-items: flex-start;
+	/*border: 1px solid black;*/
+	margin-left: 20PX;
+}
+@keyframes handmove{
+	0%{
+		transform: rotate(90deg);
+	}
+	50%{
+		transform: rotate(120deg);
+	}
+	100%{
+		transform: rotate(90deg);
+	}
+}
+.handmainleft{
+	display: flex;
+	flex-direction:row;
+	justify-content: center;
+	align-items: flex-start;
+	height: 60px;
+	width: 60px;
+	margin-right:-15px;
+	border-radius:50% ;
+	/*border: 1px solid black;*/
+	/*transform: rotate(120deg);*/
+	animation-name: handmove;
+	animation-iteration-count: infinite;
+	animation-duration: 3s;
+}
+.lefthand{
+	width: 60px;
+	height: 200px;
+	background-color: #018DFF;
+	/*margin-top:20px;*/
+	margin-right:-20px;
+	border-radius: 30px;
+	flex-direction: column;
+	display: flex;
+	justify-content: flex-end;
+	align-items: center;
+}
+.handwhite{
+	width: 80px;
+	height: 80px;
+	border-radius: 50%;
+	border: 2px solid black;
+	background-color: white;
+}
+.dormid{
+	width: 300px;
+	height:250px;
+	border-radius:40px 40px 40px 40px;
+	background: #018DFF;
+	display: flex;
+	justify-content: center;
+}
+.dorbodymid{
+	width: 250px;
+	height: 200px;
+	border: 2px solid black;
+	border-radius:20% 20% 50% 50% ;
+	background-color: white;
+	display: flex;
+	justify-content: center;
+	align-items: flex-end;
+}
+.pocket{
+	width: 200px;
+	height: 80px;
+	border: 3px solid black;
+	border-radius:5px 5px 100px 100px ;
+	background-color: white;
+	margin-bottom: 30px;
+}
+.handmainright{
+	display: flex;
+	flex-direction:row;
+	justify-content: flex-start;
+	align-items: flex-start;
+	height: 100px;
+	width: 100px;
+	border-radius: 50%;
+	/*border: 1px solid black;*/
+	margin-left:-15px;
+	border-radius:50% ;
+	transform: rotate(-30deg);
+}
+.righthand{
+	width: 60px;
+	height: 200px;
+	background-color: #018DFF;
+	margin-left: -5px;
+	border-radius: 40px 30px 30px 30px;
+	border-bottom: none;
+	flex-direction: column;
+	display: flex;
+	justify-content: flex-end;
+	align-items: center;
+}
+.legs{
+	height: 100px;
+	width: 400px;
+	margin: auto;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 20px;
+}
+.leftlegmain{
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: flex-end;
+}
+.legblue1{
+	width: 140px;
+	height: 70px;
+	background-color: #018DFF;
+	border-radius: 35px 0px 10px 10px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+.leftleg{
+	width: 170px;
+	height: 60px;
+	background-color: white;
+	border: 0px solid red;
+	border-radius: 40px 15px 40px 40px;
+	padding-right:10px ;
+	border: 3px solid black;
+	margin-top: -10px;
+}
+.rightlegmain{
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: flex-start;
+}
+.legblue2{
+	width: 140px;
+	height: 70px;
+	background-color: #018DFF;
+	border-radius: 0px 35px 10px 10px;
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-start;
+	align-items: center;
+}
+.rightleg{
+	width: 170px;
+	height: 60px;
+	background-color: white;
+	border-radius: 15px 40px 40px 40px;
+	border: 3px solid black;
+	margin-top: -10px;
+}
